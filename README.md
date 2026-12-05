@@ -16,6 +16,7 @@ Back-End · Web · Sistemas · Áudio DSP · Linux
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
+| [**PipeFlow**](https://github.com/isaquegozzi/pipeflow) | Mixer, gerenciador de perfis (TOML) e roteador de áudio nativo para PipeWire no Linux/Wayland com medidores VU em tempo real, buses virtuais, CLI e daemon | `Rust` `PipeWire` `egui` `Wayland` |
 | [**mcp-lens**](https://github.com/isaquegozzi/mcp-lens) | Proxy CLI local e dashboard web em tempo real para inspecionar, depurar e perfilar servidores MCP (stdio, Streamable HTTP/SSE, replay e detecção de context bloat) | `TypeScript` `Node.js` `Fastify` `React` `WebSocket` |
 | [**ChordPad**](https://github.com/isaquegozzi/chordpad) · [Demo](https://isaquegozzi.github.io/chordpad/) | Editor open-source 100% offline-first de cifras ChordPro, repertórios, PDF limpo e Modo Palco | `React` `TypeScript` `PWA` `Web Audio` |
 | [**Hookbox**](https://github.com/isaquegozzi/hookbox) | Servidor self-hosted para envio, recebimento e inspeção confiável de webhooks (HMAC, idempotência, outbox, circuit breaker e DLQ) | `TypeScript` `Fastify` `PostgreSQL` `Redis/BullMQ` `Docker` |
