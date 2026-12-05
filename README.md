@@ -16,6 +16,7 @@ Back-End · Web · Sistemas · Áudio DSP · Linux
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
+| [**mcp-lens**](https://github.com/isaquegozzi/mcp-lens) | Proxy CLI local e dashboard web em tempo real para inspecionar, depurar e perfilar servidores MCP (stdio, Streamable HTTP/SSE, replay e detecção de context bloat) | `TypeScript` `Node.js` `Fastify` `React` `WebSocket` |
 | [**ChordPad**](https://github.com/isaquegozzi/chordpad) · [Demo](https://isaquegozzi.github.io/chordpad/) | Editor open-source 100% offline-first de cifras ChordPro, repertórios, PDF limpo e Modo Palco | `React` `TypeScript` `PWA` `Web Audio` |
 | [**Hookbox**](https://github.com/isaquegozzi/hookbox) | Servidor self-hosted para envio, recebimento e inspeção confiável de webhooks (HMAC, idempotência, outbox, circuit breaker e DLQ) | `TypeScript` `Fastify` `PostgreSQL` `Redis/BullMQ` `Docker` |
 | [**Ministério da Música**](https://github.com/isaquegozzi/ministerio-musica-apresentacao) | Escalas, cifras e repertório para equipes musicais — em produção (~80 usuários) | `Next.js` `TypeScript` `Supabase` |
