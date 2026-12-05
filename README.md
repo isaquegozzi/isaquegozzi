@@ -2,7 +2,7 @@
 
 # Isaque Duarte
 
-Web · Sistemas · Áudio DSP · Linux
+Back-End · Web · Sistemas · Áudio DSP · Linux
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-site.isaquegozzi.workers.dev-18181b?style=flat-square&logo=cloudflare&logoColor=white)](https://site.isaquegozzi.workers.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-isaque--gozzi--duarte-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/isaque-gozzi-duarte)
@@ -16,6 +16,7 @@ Web · Sistemas · Áudio DSP · Linux
 
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
+| [**Hookbox**](https://github.com/isaquegozzi/hookbox) | Servidor self-hosted para envio, recebimento e inspeção confiável de webhooks (HMAC, idempotência, outbox, circuit breaker e DLQ) | `TypeScript` `Fastify` `PostgreSQL` `Redis/BullMQ` `Docker` |
 | [**Ministério da Música**](https://github.com/isaquegozzi/ministerio-musica-apresentacao) | Escalas, cifras e repertório para equipes musicais — em produção (~80 usuários) | `Next.js` `TypeScript` `Supabase` |
 | [**Nord VST**](https://github.com/isaquegozzi/nord-vst) | Motor DSP de piano e plugin VST3/CLAP + standalone com Dual Rack e MIDI expressivo | `Rust` `nih-plug` `egui` |
 | [**DeskInk**](https://github.com/isaquegozzi/deskind) | Tablet Android com caneta como mesa digital de baixa latência para Windows | `Kotlin` `C#` `.NET 10` |
