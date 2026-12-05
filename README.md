@@ -24,6 +24,7 @@ Back-End · Web · Sistemas · Áudio DSP · Linux
 | [**DeskInk**](https://github.com/isaquegozzi/deskind) | Tablet Android com caneta como mesa digital de baixa latência para Windows | `Kotlin` `C#` `.NET 10` |
 | [**Prompt Arena**](https://github.com/isaquegozzi/prompt-arena) | Comparação paralela de modelos de IA com latência, tokens e custo | `Next.js` `Prisma` `Docker` |
 | [**Aulas de Teclado**](https://github.com/isaquegozzi/aulas-de-teclado) | Agenda, alunos, reposições, finanças e lembretes push (PWA) | `Next.js` `Prisma` `PostgreSQL` |
+| [**PyPasso**](https://github.com/isaquegozzi/pypasso) | Caderno interativo em PT-BR com 24 aulas de Python e sandbox rodando 100% no navegador via WebAssembly ([demo](https://isaquegozzi.github.io/pypasso/)) | `TypeScript` `React` `Pyodide` |
 | [**Remoto IA**](https://github.com/isaquegozzi/remoto-ia) | Controle remoto web para agentes de código (Codex e Claude Code) pelo celular | `Node.js` `WebSocket` `SSE` |
 | [**nvidia-macos**](https://github.com/isaquegozzi/nvidia-macos) | Pesquisa de baixo nível sobre a RTX 3060 (GA106) em Linux e macOS | `C++20` `CMake` `IOKit` |
 | [**Discord Native**](https://github.com/isaquegozzi/discord-native) | Cliente desktop experimental sem Electron, com voz (DAVE/Opus) *(projeto encerrado)* | `Rust` `egui` `C++` |
