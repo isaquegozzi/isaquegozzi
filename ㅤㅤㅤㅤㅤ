@@ -1,5 +1,6 @@
 Building native Linux & audio software in Rust, developer tools, and local-first web apps.
 
+- [**CageBox**](https://github.com/isaquegozzi/cagebox) — universal zero-Docker OS sandbox, Trust-Handoff Quarantine Gate & SQLite-safe time-travel wrapper in Rust for local coding agents
 - [**StemForge**](https://github.com/isaquegozzi/stemforge) — 100% local AI stem separation (ONNX), lock-free 4-stem mixer, pitch/BPM shift & stem-aware slash-chord workstation in Rust + Tauri 2
 - [**ProofDiff**](https://github.com/isaquegozzi/proofdiff) — deterministic Rust + Tree-sitter diff-scoped mutation testing CLI & MCP server
 - [**ChordPad**](https://isaquegozzi.github.io/chordpad/) — offline-first ChordPro editor & stage PWA
